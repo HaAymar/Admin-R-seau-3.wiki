@@ -1,1 +1,2 @@
-[nstallation des VMs Centos 7](https://github.com/HaAymar/Admin-R-seau-3/wiki/I.-Installation-d'hyperviseur-vmware-ESXi#ii-installation-des-vms-centos-7)
+○ La première puisse servir de client
+○ La seconde puisse servir de serveur web
