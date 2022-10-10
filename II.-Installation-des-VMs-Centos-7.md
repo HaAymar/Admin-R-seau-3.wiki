@@ -1,0 +1,1 @@
+[nstallation des VMs Centos 7](https://github.com/HaAymar/Admin-R-seau-3/wiki/I.-Installation-d'hyperviseur-vmware-ESXi#ii-installation-des-vms-centos-7)
