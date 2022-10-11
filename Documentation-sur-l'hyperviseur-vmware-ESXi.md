@@ -17,6 +17,6 @@ Afin de pouvoir installer Centos sur la machine virtuelle il faut tout d'abord f
 - Relancer VMWare et activer de nouveau Virtualize Intel VT-x/EPT or AMD/RVI 
 - Exécuter VMWare ESXi et lancer l'installation de Centos 7 sur cette dernière.
 
-### 1. Client
+## III. Configuration du vswitch dans l'hyperviseur afin d’avoir pour avoir 2 ports group
 
 ### 2. Serveur Web
