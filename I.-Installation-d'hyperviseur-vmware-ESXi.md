@@ -1,6 +1,6 @@
 ## I. Installation d'hyperviseur vmware ESXi
-Tout d'abord nous avons eu à faire une recherche sur google.com; cela nous a conduit au site https://customerconnect.vmware.com/en/evalcenter?p=free-esxi7.
-Nous avons fait une inscription sur le site afin de pouvoir télécharger le logiciel. Les étapes pour l'installation sont les suivantes:
+Après une recherche sur google.com; cela a permis d'accéder au site https://customerconnect.vmware.com/en/evalcenter?p=free-esxi7.
+S'inscription sur le site afin de pouvoir télécharger le logiciel. Les étapes pour l'installation sont les suivantes:
 - Démarrage de la machine virtuelle VMWare
 - Création d'une nouvelle machine virtuelle VMWare ESXi
 - Clique droit sur la machine virtuelle, aller dans le menu Setting et désactiver le Virtualize Intel VT-x/EPT or AMD/RVI
