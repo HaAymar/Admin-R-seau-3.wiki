@@ -69,6 +69,22 @@ sysctl -p /etc/sysctl.conf
 ```
 service network restart
 ```
+### Apres le relancement du "service network" , tapez la commande :
+```
+nmtui
+``` 
+pour entrer dans le BIOS de la machine virtuelle (toujours en mode root avec ``` sudo su ```)!
+
+Modifier la connection:
+![image](https://user-images.githubusercontent.com/71372488/195106165-79fc358b-96a3-4bbe-919e-aedcdb4379e7.png)
+
+Prendre l'option:
+```ens192```
+![image](https://user-images.githubusercontent.com/71372488/195106481-3c10cd5d-ffae-40ee-80d9-0f3d1f0d4bc3.png)
+
+Cochez la "connexion automatique" et "disponible à tout les utilisateurs"
+![image](https://user-images.githubusercontent.com/71372488/195107107-075d935b-6b2d-4a59-a5fe-4c97cb8068c8.png)
+
 
 ## Bibliographie:
 1. https://moodle.ephec.be/course/view.php?id=13900
