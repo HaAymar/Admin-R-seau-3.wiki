@@ -9,5 +9,6 @@
   - Cliquer sur "Mise en réseau" puis sur "ajouter un commutateur virtuel standard"
 ![image](https://user-images.githubusercontent.com/71372488/195090859-be17acb1-d21f-43fa-88fe-a7ec10fa0552.png)
 
-
-
+  - Choisir le nom du port (ex: Serveur Web)
+  - Ajoutez le dans Vswitch crée
+  - Activation dans la machine virtuelle
