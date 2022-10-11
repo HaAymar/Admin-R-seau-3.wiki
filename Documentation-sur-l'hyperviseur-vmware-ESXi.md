@@ -70,3 +70,7 @@ sysctl -p /etc/sysctl.conf
 service network restart
 ```
 
+## Bibliographie:
+1. https://moodle.ephec.be/course/view.php?id=13900
+2. https://customerconnect.vmware.com/en/evalcenter?p=free-esxi7
+3. http://isoredirect.centos.org/centos/7/isos/x86_64/
