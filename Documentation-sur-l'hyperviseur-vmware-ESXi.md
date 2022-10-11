@@ -85,7 +85,9 @@ Prendre l'option:
 Cochez la "connexion automatique" et "disponible à tout les utilisateurs"
 ![image](https://user-images.githubusercontent.com/71372488/195107107-075d935b-6b2d-4a59-a5fe-4c97cb8068c8.png)
 
-
+Apres tapez la commande:
+``` reboot ```
+Pour tout les changements faits.
 ## Bibliographie:
 1. https://moodle.ephec.be/course/view.php?id=13900
 2. https://customerconnect.vmware.com/en/evalcenter?p=free-esxi7
